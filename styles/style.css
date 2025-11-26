@@ -1,0 +1,15 @@
+h1 {
+    color: wheat
+}
+body{
+    background-color: black;
+    display: flex;  
+    flex-direction: column;
+    align-items: center;
+}
+a {
+    background-color: aliceblue;
+    border-radius: 10px;
+    margin: 20px;
+    text-decoration: none;
+}
